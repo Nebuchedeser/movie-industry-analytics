@@ -1,8 +1,12 @@
 # Movie Industry Analytics
 
+[![Pipeline checks](https://github.com/Nebuchedeser/movie-industry-analytics/actions/workflows/checks.yml/badge.svg)](https://github.com/Nebuchedeser/movie-industry-analytics/actions/workflows/checks.yml)
+
 A data engineering project that turns movie metadata from The Movie Database (TMDB) into a PostgreSQL warehouse and an interactive dashboard. It shows how reported revenue, production budgets, and audience ratings vary across the films in a configurable sample.
 
 I built the project end to end, from API extraction and dlt ingestion through dbt modeling, data quality checks, and the Streamlit dashboard. The original implementation was submitted as the ITC 6050 Data Engineering final project for Group 2.
+
+![Streamlit dashboard preview showing genre and decade filters, movie metrics, and charts for the fictional demo dataset](docs/dashboard-preview.png)
 
 ## Architecture
 
