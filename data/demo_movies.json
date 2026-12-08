@@ -1,0 +1,29 @@
+{
+  "genres": [
+    {"id": 1, "name": "Adventure"},
+    {"id": 2, "name": "Comedy"},
+    {"id": 3, "name": "Drama"},
+    {"id": 4, "name": "Science Fiction"},
+    {"id": 5, "name": "Thriller"}
+  ],
+  "movies": [
+    {"id": 101, "title": "The Quiet Harbor", "release_date": "1986-05-09", "genres": [{"id": 3}], "budget": 2400000, "revenue": 8300000, "vote_average": 7.4, "vote_count": 380},
+    {"id": 102, "title": "Midnight Relay", "release_date": "1989-09-15", "genres": [{"id": 4}, {"id": 5}], "budget": 13000000, "revenue": 77000000, "vote_average": 7.7, "vote_count": 1540},
+    {"id": 103, "title": "Postcards from Elsewhere", "release_date": "1993-07-02", "genres": [{"id": 2}, {"id": 3}], "budget": 4000000, "revenue": 19000000, "vote_average": 7.1, "vote_count": 430},
+    {"id": 104, "title": "Signal at Dawn", "release_date": "1996-11-15", "genres": [{"id": 4}, {"id": 5}], "budget": 27000000, "revenue": 133000000, "vote_average": 7.9, "vote_count": 2500},
+    {"id": 105, "title": "Orchard of Secrets", "release_date": "1996-03-08", "genres": [{"id": 3}, {"id": 5}], "budget": 5000000, "revenue": 9600000, "vote_average": 6.8, "vote_count": 240},
+    {"id": 106, "title": "A Map of Small Roads", "release_date": "2001-04-20", "genres": [{"id": 1}, {"id": 3}], "budget": 12000000, "revenue": 41000000, "vote_average": 7.5, "vote_count": 710},
+    {"id": 107, "title": "Clouds over Bell Street", "release_date": "2004-10-01", "genres": [{"id": 2}, {"id": 3}], "budget": 7200000, "revenue": 3600000, "vote_average": 6.5, "vote_count": 82},
+    {"id": 108, "title": "The Fifth Crossing", "release_date": "2007-06-08", "genres": [{"id": 1}, {"id": 5}], "budget": 48000000, "revenue": 157000000, "vote_average": 7.2, "vote_count": 1640},
+    {"id": 109, "title": "Low Orbit", "release_date": "2011-07-22", "genres": [{"id": 1}, {"id": 4}], "budget": 82000000, "revenue": 325000000, "vote_average": 7.8, "vote_count": 3970},
+    {"id": 110, "title": "Paper Moons", "release_date": "2013-04-19", "genres": [{"id": 2}, {"id": 2}], "budget": 8000000, "revenue": 67000000, "vote_average": 7.0, "vote_count": 890},
+    {"id": 111, "title": "A Winter Frequency", "release_date": "2016-02-26", "genres": [{"id": 4}, {"id": 5}], "budget": 17000000, "revenue": 56000000, "vote_average": 7.6, "vote_count": 1030},
+    {"id": 112, "title": "The Narrow Season", "release_date": "2016-10-07", "genres": [{"id": 3}], "budget": 6000000, "revenue": 18000000, "vote_average": 8.0, "vote_count": 1120},
+    {"id": 113, "title": "Last Train to Meridian", "release_date": "2019-08-16", "genres": [{"id": 1}, {"id": 2}], "budget": 35000000, "revenue": 173000000, "vote_average": 7.3, "vote_count": 1830},
+    {"id": 114, "title": "After the Tide", "release_date": "2021-05-14", "genres": [{"id": 3}], "budget": 3100000, "revenue": 11800000, "vote_average": 7.0, "vote_count": 120},
+    {"id": 115, "title": "Twelve Minutes of Light", "release_date": "2023-08-11", "genres": [{"id": 1}, {"id": 4}], "budget": 95000000, "revenue": 412000000, "vote_average": 8.2, "vote_count": 5240},
+    {"id": 116, "title": "The Far Shore", "release_date": "2024-03-15", "genres": [], "budget": 2000000, "revenue": 4800000, "vote_average": 6.8, "vote_count": 68},
+    {"id": 117, "title": "October Archive", "release_date": "", "genres": [{"id": 3}], "budget": 1200000, "revenue": 6000000, "vote_average": 6.7, "vote_count": 55},
+    {"id": 118, "title": "The Second Ticket", "release_date": "2024-08-09", "genres": [{"id": 2}], "budget": 0, "revenue": 7200000, "vote_average": 6.9, "vote_count": 150}
+  ]
+}

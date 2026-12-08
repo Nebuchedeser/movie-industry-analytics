@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.env
+.venv/
+venv/
+
+.dlt/
+.streamlit/secrets.toml
+.pytest_cache/
+
+target/
+dbt_packages/
+logs/
+analytics/.user.yml
+
+*.duckdb
+*.db
+
+# Local course reference material, not part of the submitted code repo.
+Project/
+theory-material/

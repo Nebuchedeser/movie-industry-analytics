@@ -1,0 +1,49 @@
+name: Pipeline checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    env:
+      MOVIE_DATA_SOURCE: demo
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_PORT: "5432"
+      POSTGRES_USER: itc6050
+      POSTGRES_PASSWORD: itc6050
+      POSTGRES_DB: movies
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: itc6050
+          POSTGRES_PASSWORD: itc6050
+          POSTGRES_DB: movies
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U itc6050 -d movies"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Load the demo twice to check snapshot replacement
+        run: |
+          python pipeline.py
+          python pipeline.py
+      - run: dbt build --project-dir analytics --profiles-dir analytics
+      - run: python -m unittest discover -s tests -p check_demo.py

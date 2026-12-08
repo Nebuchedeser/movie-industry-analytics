@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: "{{ 'demo_raw' if env_var('MOVIE_DATA_SOURCE', 'tmdb') == 'demo' else 'raw' }}"
+    tables:
+      - name: movies
+        description: Raw movie details loaded by dlt.
+      - name: genres
+        description: Movie genre lookup table loaded by dlt.
